@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+} 
+
+body{
+    background:#0f172a;
+    color:white;
+}
+    .navbar{
+        border: 1px solid #0b1220;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0b1220;
+        padding: 20px;
+        position:fixed;
+        width: 100%;
+
+        
+       
+    }
+    .name h2{
+color: aqua;
+margin-left: 80px;
+    }
+    
+    
+    .link a{
+        margin-left: 80px;
+        text-decoration: none;
+        color: white;
+        
+    }
+    .link a:hover{
+        cursor: pointer;
+        color: aqua;
+       
+     box-shadow:0 0 40px #38bdf8; 
+    }
+
+
+    .java{
+        background:linear-gradient(135deg,#0f172a,#1e293b);
+        width: 100%;
+        height: 700px;
+
+      
+    }
+    .intro{
+       margin-left: 260px;
+margin-top: 200px;
+    }
+    
+    .intro p{
+ margin-top: 10px;
+    }
+    .intro h1{
+font-size: 60px;
+    }
+    .intro span{
+        color: aqua;
+    }
+    .intro h3{
+        font-size: 25px;
+        margin: 5px;
+    }
+    .intro h3{
+        margin-top: 20px;
+    }
+    .btn button{
+border: none;
+border-radius: 20px;
+padding: 15px;
+width: 170px;
+color: white;
+background-color: aqua;
+margin-top: 18px;
+    }
+
+    .btn button:hover{
+        cursor: pointer;
+        transform: scale(1.1);
+        background-color: white;
+        color: aqua;
+         box-shadow:0 0 40px #38bdf8; 
+    }
+    
+    .img img{
+        height: 300px;
+        width: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-top: 150px;
+        margin-left: 120px;
+        
+ border:5px solid #38bdf8;
+     box-shadow:0 0 40px #38bdf8; 
+    }
+.img img:hover{
+      box-shadow:0 0 40px white; 
+      
+    
+}
+
+
+
+    .ph{
+        display: flex;
+       
+    }
+    .a{
+        text-align: center;
+        margin-top: 150px;
+        color: aqua;
+    }
+
+    .para {
+        border: 1px solid aqua;
+        padding: 20px;
+        margin-top:50px;
+        margin-left: 100px;
+        margin-right: 100px;
+        color:aqua ;
+        border-radius: 20px;
+         box-shadow:0 0 40px #38bdf8; 
+    }
+    .para:hover{
+        cursor: pointer;
+          box-shadow:0 0 40px #b1d1de; 
+          
+    }
+
+    footer{
+        border: 1px solid none;
+        background-color: #0b1220;            
+        color: white;
+        text-align:center ;
+        margin-top: 100px;
+        padding: 10px;
+        margin-bottom: 40px;
+             box-shadow:0 0 10px #38bdf8; 
+    }
+
+    .pro{
+        text-align: center;
+        margin-top: 150px;
+        color: aqua;
+    }
+
+    .card{
+        border: 1px solid aqua;
+        margin-top: 25px;
+        
+        width: 500px;
+        border-radius: 15px;
+        padding: 15px;
+                 box-shadow:0 0 40px #38bdf8; 
+background-color: rgb(64, 64, 124);
+text-align: center;
+
+    }
+
+    .card:hover{
+        cursor: pointer;
+        transform: scale(1.1);
+         box-shadow:0 0 40px white; 
+    }
+
+    .cimg img{
+        height: 100px;
+        width: 100px;
+        border-radius: 20px;
+        margin-bottom: 10px;
+        object-fit: cover;
+         
+    }
+
+    .main{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+
+    }
+
+    .form{
+  border: 1px solid aqua;
+  padding: 30px;
+                  box-shadow:0 0 40px #38bdf8; 
+  margin-top: 30px;
+  margin-left: 40px;
+  margin-right: 40px;
+  border-radius: 15px;
+ }
+ .eml{
+  text-align: center;
+  color: aqua;
+  margin-top: 150px;
+ }
+ .ho{
+  color:blue;
+
+ }
+ .demo button:hover{
+
+transform: scale(1.2);
+background-color: white;
+color:aqua;
+box-shadow:0 0 40px #38bdf8; 
+ }
+
+ /* skill.......... */
+.skill button{
+    background-color: rgb(108, 193, 193);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 300px;
+    border: none;
+    margin: 20px;
+   
+}
+.skill button:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+                      box-shadow:0 0 40px #38bdf8; 
+}
+
+.sk{
+    display: flex;
+      justify-content: center;
+}
+.s{
+    text-align: center;
+    color: aqua;
+    margin-top: 150px;
+}
+
+
+/* ...copy........ */
+ @media(max-width:768px){ 
+
+    .navbar{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .name h2{
+        margin-left: 0;
+    }
+
+    .link{
+        margin-top: 15px;
+    }
+
+    .link a{
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .ph{
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .intro{
+        margin-left: 0;
+        margin-top: 40px;
+        padding: 20px;
+    }
+
+    .intro h1{
+        font-size: 40px;
+    }
+
+    .img img{
+        width: 220px;
+        height: 220px;
+        margin-left: 0;
+        margin-top: 120px;
+    }
+
+    .java{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .para{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .sk{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill button{
+        width: 250px;
+        margin: 10px;
+    }
+
+    .main{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+    }
+
+    .form{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+} 
+
+  
+</style>
+
+<body>
+   <div class="navbar">
+  <div class="name">
+    <h2>GAURAV </h2>
+  </div>
+  <div class="link">
+    <a href="sa1.html">Home</a>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Project</a>
+    <a href="#">Contact</a>
+  </div>
+   </div>
+ 
+   <!-- java............ -->
+   <div class="java">
+     <div class="ph">
+<div class="intro">
+   
+ <h1>Hello,l'm <span>Gaurav</span></h1>
+ <h3>Full Stack Java Developer</h3>
+ <p>computer engineering diploma student. passionate about java, web development and <br> modern UI design</p>
+ <div class="btn"><button>View Project</button></div>
+</div>
+<div class="img">
+  <img src="MYPHOTO.jpeg" alt="MYPHOTO">
+ </div>
+ </div>
+   </div>
+
+   <!-- about......... -->
+
+   <h1 class="a">About me</h1>
+
+   <div class="para">
+<p>
+I am a Computer Engineering Diploma student passionate about coding,
+Java Development, HTML, CSS, Bootstrap, JavaScript and Full Stack Development. 
+My goal is to become a successful Software Engineer and build impactful projects.
+</p>
+   </div>
+
+
+   <!-- skill...... -->
+<h1 class="s">Skills</h1>
+ <div class="sk">
+<div class="skill"> <button>HTML5 </button></div>
+<div class="skill"> <button>CSS </button></div>
+<div class="skill"> <button>BOOTSRAP </button></div>
+<div class="skill"> <button>JAVASCRIPT</button></div>
+</div>
+
+<div class="sk">
+<div class="skill"> <button>JAVA</button></div>
+<div class="skill"> <button>MYSQL </button></div>
+<div class="skill"> <button>REACT </button></div>
+<div class="skill"> <button>GITHUB </button></div>
+</div>
+
+<!-- project...... -->
+ <h1 class="pro">Projects</h1>
+ <div class="main">
+ <div class="card">
+     <div class="cimg">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk-s6PwbkXgsl_1F2aBpN6Go6jkYj-uI9OiXIMN-AoSs3ctqOfkjym6mA&s=10" alt="">
+</div>
+<h4>Court Sync</h4>
+<p>Case updates and court notification system.</p>
+ </div>
+
+
+<div class="card">
+    <div class="cimg">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnzrK0YOnnOb7myHJ4jnIW0ulc8agqhI1R73pJAf9aguxSBXSzON3QAaR_MglzFm4_ypiOhO5Kwp9_Qw6as6JesEp4iezJQQ" alt="">
+</div>
+<h4>Amazon Clone</h4>
+<p>Responsive e-commerce website UI.</p>
+ </div>
+
+
+<div class="card">
+     <div class="cimg">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI1QCt8IchLLbMDQBGGD9U62slrFTv2-v0qoYHy2dIHNvgyCfQSDK18L7P&s=10" alt="">
+</div>
+<h4>Portfolio Website</h4>
+<p>Modern personal portfolio using Bootstrap.</p>
+ </div>
+ </div>
+
+<!-- contact....... -->
+    <h1 class="eml">Forget email form</h1>
+
+<form class="form">
+  
+
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label ho">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text ">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label ho">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1 ho">Check me out</label>
+  </div>
+  <div class="demo"><button type="submit" class="btn btn-info ">Submit</button ></div>
+</form>
+
+
+
+<footer>@2026 Gaurav kawale</footer>
+</body>
+</html>
